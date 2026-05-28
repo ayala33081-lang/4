@@ -1,6 +1,9 @@
 import fs from 'fs/promises';
 import colors from 'colors';
 
+colors.setTheme({
+greenUnderLine: ['green', 'underline']});
+
 fs.readFile(`./node4/products.txt`, 'utf-8')
     .then((data) => {
         const prodacts = data.split('\n');
